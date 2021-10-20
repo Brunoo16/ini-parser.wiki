@@ -65,4 +65,4 @@ Test
 16
 0.0
 ```
-The last being 0.0 because such field (Field3), doesn't exist, therefore it returns the default value passed on the third parameter on the read methods (such parameter is 0 by default for ReadValueAsInteger and ReadValueAsFloat, and "None" for ReadValueAsString).
+The last being 0.0 because such field (Field3), doesn't exist, therefore it returns the default value passed on the third parameter on the read methods (such parameter is 0 by default for ReadValueAsInteger and ReadValueAsFloat, and "None" for ReadValueAsString)..
